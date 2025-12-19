@@ -1,0 +1,18 @@
+# Віртуальне оточення
+venv/
+.venv/
+env/
+
+# Python кеш
+__pycache__/
+*.pyc
+
+# Docker
+*.log
+
+# Файли IDE
+.vscode/
+.idea/
+
+# Звіт
+.gdoc
